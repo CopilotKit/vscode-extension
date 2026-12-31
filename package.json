@@ -210,5 +210,13 @@
   "engines": {
     "vscode": "^1.90.0"
   },
-  "pricing": "Free"
+  "pricing": "Free",
+  "pnpm": {
+    "overrides": {
+      "vite": "7.3.8",
+      "proxy-addr": "2.0.8",
+      "cross-spawn": "7.1.1",
+      "@a2ui/web_core": "0.10.2"
+    }
+  }
 }
